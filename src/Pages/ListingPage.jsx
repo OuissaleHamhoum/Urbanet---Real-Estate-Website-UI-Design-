@@ -1,5 +1,4 @@
 import React, { useState, useMemo } from 'react';
-import { useNavigate } from 'react-router-dom';
 import Header from '../components/Header/Header';
 import CTABanner from '../components/Common/CTABanner';
 import Footer from '../components/Footer/Footer';
@@ -108,7 +107,6 @@ const PropertyCard = ({ property, onClick }) => (
 
 /* ── Main Listing Page ── */
 const ListingPage = () => {
-  const navigate = useNavigate();
   const [selected, setSelected] = useState(null);
   const [filters, setFilters] = useState({
     buildingType: 'All type',

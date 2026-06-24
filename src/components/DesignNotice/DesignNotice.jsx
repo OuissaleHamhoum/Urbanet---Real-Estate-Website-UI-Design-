@@ -1,17 +1,6 @@
-import React, { useState, useEffect } from 'react';
 import './DesignNotice.css';
 
 const DesignNotice = () => {
-  const [isVisible, setIsVisible] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setIsVisible(false);
-    }, 6000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
   /*if (!isVisible) return null;
 
   return (
@@ -33,7 +22,8 @@ const DesignNotice = () => {
       </div>
     </div>
   );*/
-  
+
+  return null;
 };
 
 export default DesignNotice;
