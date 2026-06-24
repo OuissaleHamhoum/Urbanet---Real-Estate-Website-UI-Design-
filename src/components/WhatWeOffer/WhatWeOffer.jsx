@@ -36,20 +36,25 @@ const WhatWeOffer = () => {
         </div>
 
         <div className="offer-grid">
-          {offers.map((offer, index) => (
-            <div 
-              key={index} 
-              className="offer-card"
-              style={{ backgroundImage: `url(${offer.image})` }}
-            >
-              <div className="offer-card-overlay">
-                <div className="offer-card-content">
-                  <h3>{offer.title}</h3>
-                  <p>{offer.description}</p>
+          {offers.map((offer, index) => {
+            const imageUrl = offer.image.startsWith('http') || offer.image.startsWith('data:')
+              ? offer.image
+              : `${process.env.PUBLIC_URL}${offer.image}`;
+            return (
+              <div 
+                key={index} 
+                className="offer-card"
+                style={{ backgroundImage: `url("${imageUrl}")` }}
+              >
+                <div className="offer-card-overlay">
+                  <div className="offer-card-content">
+                    <h3>{offer.title}</h3>
+                    <p>{offer.description}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

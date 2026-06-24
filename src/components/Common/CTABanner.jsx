@@ -2,10 +2,18 @@ import React from 'react';
 import './CTABanner.css';
 
 const CTABanner = ({ title, subtitle, buttonText, onButtonClick, bgImage, layout = "centered" }) => {
+  const imageUrl = bgImage && (
+    bgImage.startsWith('http') || 
+    bgImage.startsWith('data:') || 
+    (process.env.PUBLIC_URL && bgImage.startsWith(process.env.PUBLIC_URL))
+  )
+    ? bgImage
+    : `${process.env.PUBLIC_URL}${bgImage}`;
+
   return (
     <div 
       className={`cta-banner ${layout}-layout`}
-      style={{ backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(${bgImage})` }}
+      style={{ backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("${imageUrl}")` }}
     >
       <div className="cta-container">
         {layout === "split" ? (

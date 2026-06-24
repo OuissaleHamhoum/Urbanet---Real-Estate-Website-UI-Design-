@@ -3,10 +3,10 @@ import './Partners.css';
 
 const Partners = () => {
   const logos = [
-    "/assets/images/logoipsum.png",
-    "/assets/images/logo 2.png",
     "/assets/images/logo ipsum.png",
-    "/assets/images/logo.png",
+    "/assets/images/logo 3.png",
+    "/assets/images/logo 4.png",
+    "/assets/images/logo 2.png",
     "/assets/images/logoipsum.png"
   ];
 
