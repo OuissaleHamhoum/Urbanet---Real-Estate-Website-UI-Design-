@@ -4,12 +4,10 @@
   flex-direction: column;
 }
 
-/* Utility classes */
 .text-center {
   text-align: center;
 }
 
-/* Loading state */
 .loading {
   display: flex;
   align-items: center;

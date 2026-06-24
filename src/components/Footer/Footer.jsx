@@ -1,92 +1,101 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaTwitter } from 'react-icons/fa';
 import './Footer.css';
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
+  const currentYear = 2025;
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    alert("Thank you for subscribing to Urbanet updates!");
+  };
 
   return (
-    <footer className="footer" id="contact">
+    <footer className="footer">
       <div className="footer-container">
         <div className="footer-grid">
-          <div className="footer-section">
+          {/* Column 1: Brand & Teaser */}
+          <div className="footer-section brand-column">
             <div className="footer-logo">
-              <span className="logo-icon">🏡</span>
-              <span className="logo-text">Urbanet</span>
+            <img 
+            src={`${process.env.PUBLIC_URL}/assets/images/brand-logo.png`} 
+            alt="Urbanet Logo" 
+            className="footer-logo-img"
+          />
             </div>
             <p className="footer-description">
-              Turning Real Estate Dreams Into Reality. 
-              Your trusted partner in property buying, selling, and renting.
+              Helping You Find the Perfect Home, Every Step of the Way.
             </p>
-            <div className="social-links">
-              <a href="#" className="social-icon" aria-label="Facebook">
-                <i className="fab fa-facebook-f"></i>
-              </a>
-              <a href="#" className="social-icon" aria-label="Twitter">
-                <i className="fab fa-twitter"></i>
-              </a>
-              <a href="#" className="social-icon" aria-label="Instagram">
-                <i className="fab fa-instagram"></i>
-              </a>
-              <a href="#" className="social-icon" aria-label="YouTube">
-                <i className="fab fa-youtube"></i>
-              </a>
-              <a href="#" className="social-icon" aria-label="LinkedIn">
-                <i className="fab fa-linkedin-in"></i>
-              </a>
-            </div>
           </div>
 
+          {/* Column 2: Listing Properties */}
           <div className="footer-section">
-            <h4>Quick Links</h4>
+            <h4>Listing Properties</h4>
             <ul>
-              <li><a href="#home"><i className="fas fa-chevron-right"></i> Home</a></li>
-              <li><a href="#properties"><i className="fas fa-chevron-right"></i> Properties</a></li>
-              <li><a href="#services"><i className="fas fa-chevron-right"></i> Services</a></li>
-              <li><a href="#testimonials"><i className="fas fa-chevron-right"></i> Testimonials</a></li>
-              <li><a href="#contact"><i className="fas fa-chevron-right"></i> Contact</a></li>
+              <li><Link to="/listings">Apartment</Link></li>
+              <li><Link to="/listings">Houses</Link></li>
+              <li><Link to="/listings">Villa</Link></li>
+              <li><Link to="/listings">Penthouse</Link></li>
             </ul>
           </div>
 
+          {/* Column 3: Support */}
           <div className="footer-section">
-            <h4>Our Services</h4>
+            <h4>Support</h4>
             <ul>
-              <li><a href="#"><i className="fas fa-chevron-right"></i> Buy a Property</a></li>
-              <li><a href="#"><i className="fas fa-chevron-right"></i> Sell a Property</a></li>
-              <li><a href="#"><i className="fas fa-chevron-right"></i> Rent a Property</a></li>
-              <li><a href="#"><i className="fas fa-chevron-right"></i> Property Management</a></li>
-              <li><a href="#"><i className="fas fa-chevron-right"></i> Real Estate Consulting</a></li>
+              <li><a href="#/help">Help Center</a></li>
+              <li><a href="#/faq">FAQs</a></li>
+              <li><a href="#/contact">Contact Support</a></li>
             </ul>
           </div>
 
+          {/* Column 4: Legal */}
           <div className="footer-section">
-            <h4>Contact Info</h4>
-            <div className="contact-info">
-              <p><i className="fas fa-map-marker-alt"></i> 123 Real Estate Ave, NY 10001</p>
-              <p><i className="fas fa-phone"></i> (555) 123-4567</p>
-              <p><i className="fas fa-envelope"></i> info@urbanet.com</p>
-              <p><i className="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</p>
-            </div>
-            
-            <div className="newsletter">
-              <h5>Subscribe to Our Newsletter</h5>
-              <div className="newsletter-input">
-                <input type="email" placeholder="Enter your email" />
-                <button aria-label="Subscribe">
-                  <i className="fas fa-paper-plane"></i>
-                </button>
-              </div>
-            </div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#/privacy">Privacy Policy</a></li>
+              <li><a href="#/terms">Terms of Service</a></li>
+            </ul>
+          </div>
+
+          {/* Column 5: Subscribe */}
+          <div className="footer-section subscribe-column">
+            <h4>Subscribe for Updates</h4>
+            <p className="subscribe-description">
+              Get the latest news and updates directly in your inbox.
+            </p>
+            <form className="subscribe-form" onSubmit={handleSubmit}>
+              <input 
+                type="email" 
+                placeholder="Enter your email" 
+                required 
+                className="subscribe-input"
+              />
+              <button type="submit" className="subscribe-btn">
+                Send
+              </button>
+            </form>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p>&copy; {currentYear} Urbanet. All rights reserved.</p>
-          <div className="footer-bottom-links">
-            <a href="#">Privacy Policy</a>
-            <span>|</span>
-            <a href="#">Terms of Service</a>
-            <span>|</span>
-            <a href="#">Cookie Policy</a>
+          <p className="copyright-text">
+            {currentYear} Urbanet. All rights reserved.
+          </p>
+          <div className="footer-social-links">
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Twitter">
+              <FaTwitter />
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Facebook">
+              <FaFacebookF />
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Instagram">
+              <FaInstagram />
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="LinkedIn">
+              <FaLinkedinIn />
+            </a>
           </div>
         </div>
       </div>

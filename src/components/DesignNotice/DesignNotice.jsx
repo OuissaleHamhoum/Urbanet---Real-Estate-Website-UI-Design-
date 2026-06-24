@@ -12,7 +12,7 @@ const DesignNotice = () => {
     return () => clearTimeout(timer);
   }, []);
 
-  if (!isVisible) return null;
+  /*if (!isVisible) return null;
 
   return (
     <div className="design-notice">
@@ -32,7 +32,8 @@ const DesignNotice = () => {
         </button>
       </div>
     </div>
-  );
+  );*/
+  
 };
 
 export default DesignNotice;

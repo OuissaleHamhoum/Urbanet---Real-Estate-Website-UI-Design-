@@ -1,0 +1,126 @@
+.testimonials-section {
+  padding: 6rem 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials-container {
+  padding: 0 2rem;
+}
+
+.testimonial-card {
+  background: #f8fafc; /* Very light slate gray background */
+  border-radius: 24px;
+  padding: 5rem 4rem;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonials-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 2.5rem;
+}
+
+.testimonial-content-wrapper {
+  max-width: 750px;
+  margin-bottom: 2.5rem;
+}
+
+.testimonial-text {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #334155;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.testimonial-author-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.author-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.author-role {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 0.25rem;
+}
+
+/* Testimonial slider navigation controls */
+.testimonial-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.control-arrow-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  background: transparent;
+  color: #334155;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.control-arrow-btn:hover {
+  background: #0f172a;
+  color: white;
+  border-color: #0f172a;
+}
+
+.slide-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.slide-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slide-dot.active {
+  width: 24px;
+  border-radius: 4px;
+  background: #0f172a;
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    padding: 3rem 1.5rem;
+  }
+  .testimonials-title {
+    font-size: 1.8rem;
+  }
+  .testimonial-text {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonials-container {
+    padding: 0 1rem;
+  }
+}

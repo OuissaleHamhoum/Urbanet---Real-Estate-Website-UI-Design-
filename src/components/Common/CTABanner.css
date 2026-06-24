@@ -1,0 +1,105 @@
+.cta-banner {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  border-radius: 20px;
+  padding: 6rem 4rem;
+  margin: 5rem auto;
+  max-width: 1200px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  position: relative;
+}
+
+.cta-container {
+  width: 100%;
+}
+
+/* Centered Layout Styles */
+.cta-centered-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.cta-centered-wrapper .cta-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.cta-centered-wrapper .cta-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Split Layout Styles */
+.cta-split-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.cta-split-wrapper .cta-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.cta-split-wrapper .cta-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cta-split-wrapper .cta-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 1.8rem;
+}
+
+/* CTA Button Styles */
+.cta-btn {
+  background: white;
+  color: #111827;
+  border: none;
+  padding: 0.9rem 2.2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.25);
+}
+
+@media (max-width: 992px) {
+  .cta-banner {
+    margin: 3rem 1.5rem;
+    padding: 4rem 2rem;
+  }
+  .cta-split-wrapper {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  .cta-split-wrapper .cta-right {
+    align-items: center;
+  }
+  .cta-centered-wrapper .cta-title,
+  .cta-split-wrapper .cta-title {
+    font-size: 2.2rem;
+  }
+}
