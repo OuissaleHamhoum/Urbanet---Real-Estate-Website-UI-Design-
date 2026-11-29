@@ -1,8 +1,8 @@
 import React from 'react';
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
-import HomePage from './pages/HomePage';
-import AboutPage from './pages/AboutPage';
-import ListingPage from './pages/ListingPage';
+import HomePage from './Pages/HomePage';
+import AboutPage from './Pages/AboutPage';
+import ListingPage from './Pages/ListingPage';
 import './App.css';
 
 function App() {
